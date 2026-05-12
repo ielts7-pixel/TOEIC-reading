@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Test A2 教學指南 - How to Teach Complex Reading Questions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .info-banner {
+            background: #fff3e0;
+            border-left: 5px solid #ff9800;
+            padding: 15px 20px;
+            margin: 20px;
+            border-radius: 5px;
+            color: #333;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #f5f5f5;
+            border-bottom: 2px solid #667eea;
+            flex-wrap: wrap;
+            overflow-x: auto;
+        }
+
+        .nav-tabs button {
+            flex: 1;
+            min-width: 140px;
+            padding: 15px 10px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 0.95em;
+            font-weight: 500;
+            color: #666;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+            white-space: nowrap;
+        }
+
+        .nav-tabs button:hover {
+            background: #efefef;
+            color: #667eea;
+        }
+
+        .nav-tabs button.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+            background: white;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-weight: bold;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .subsection-title {
+            font-size: 1.3em;
+            color: #764ba2;
+            margin: 25px 0 15px 0;
+            font-weight: bold;
+            margin-top: 25px;
+        }
+
+        .example-box {
+            background: #e3f2fd;
+            border-left: 5px solid #2196f3;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .example-box .label {
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .example-box .text {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .teaching-steps {
+            background: #f0f4ff;
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .teaching-steps strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.05em;
+        }
+
+        .step {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+
+        .step-number {
+            font-weight: bold;
+            color: #667eea;
+            margin-right: 8px;
+        }
+
+        .step-content {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .vocab-box {
+            background: #fff9e6;
+            border-left: 4px solid #fbc02d;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-size: 0.95em;
+        }
+
+        .vocab-box strong {
+            color: #f57f17;
+        }
+
+        .key-point {
+            background: #ffebee;
+            border-left: 5px solid #d32f2f;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            color: #c62828;
+        }
+
+        .tips-box {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .tips-box strong {
+            color: #2e7d32;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .tips-box ul {
+            margin-left: 20px;
+            color: #333;
+        }
+
+        .tips-box li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .comparison-table th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .comparison-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .comparison-table tr:hover {
+            background: #f5f5f5;
+        }
+
+        .answer-explanation {
+            background: #c8e6c9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            color: #2e7d32;
+        }
+
+        .answer-explanation strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8em; }
+            .nav-tabs button { min-width: 100px; padding: 10px 8px; font-size: 0.85em; }
+            .section-title { font-size: 1.5em; }
+            .content { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📖 Reading Test 破題攻略</h1>
+            <p>4 大解題策略 + 單字背誦法，A2 學生也能讀懂複雜題目</p>
+        </header>
+
+        <div class="info-banner">
+            ℹ️ <strong>你會學到：</strong> 即使詞彙有限，也能用邏輯推理和結構分析來解答複雜題目。本指南提供實戰解題方法 + 高效背單字技巧。
+        </div>
+
+        <div class="nav-tabs">
+            <button class="tab-btn active" data-tab="strategy1">策略1：關鍵詞提取</button>
+            <button class="tab-btn" data-tab="strategy2">策略2：句型分析</button>
+            <button class="tab-btn" data-tab="strategy3">策略3：上下文推論</button>
+            <button class="tab-btn" data-tab="strategy4">策略4：中文轉換</button>
+            <button class="tab-btn" data-tab="vocab">背單字方法</button>
+            <button class="tab-btn" data-tab="tips">快速查詢</button>
+        </div>
+
+        <div class="content">
+            <!-- Strategy 1 -->
+            <div id="strategy1" class="tab-content active">
+                <div class="section">
+                    <h2 class="section-title">策略 1️⃣ 關鍵詞提取法</h2>
+                    <p style="color: #666; margin-bottom: 20px;">最有效的題型：代詞、固定搭配、簡單邏輯題</p>
+
+                    <div class="example-box">
+                        <span class="label">📌 原題目：</span>
+                        <div class="text">
+                            <strong>Q101. "Please e-mail Ms. Matthews to let _____ know when you arrive in Birmingham."</strong><br>
+                            (A) she<br>
+                            (B) her<br>
+                            (C) herself<br>
+                            (D) her own
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">🎯 解題步驟</h3>
+
+                    <div class="teaching-steps">
+                        <strong>第 1 步：拆解句子，找出核心結構</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                主要動詞：<strong>"e-mail"</strong> = 發郵件<br>
+                                誰？你<br>
+                                給誰？Ms. Matthews<br>
+                                做什麼？<strong>"to let _____ know"</strong> = 讓____知道
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 2 步：理解 "to let...know" 這個固定搭配</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                用中文解釋："讓某人知道"<br>
+                                <strong>"to let sb know" = 告訴某人</strong><br>
+                                空格需要填代詞（someone）
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vocab-box">
+                        <strong>💡 固定搭配提醒：</strong><br>
+                        "let me/him/her/you/them know" = 告訴...、讓...知道<br>
+                        空格通常是 <strong>賓格代詞</strong> (me, him, her, us, them)
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 3 步：邏輯推理</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                你發郵件給 Ms. Matthews<br>
+                                目的：讓 <strong>誰</strong> 知道你何時到達？<br>
+                                答案：當然是 Ms. Matthews 本人！<br>
+                                <strong>用賓格代詞：her</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-explanation">
+                        <strong>✅ 答案：(B) her</strong><br>
+                        因為 "let her know" = 告訴她<br>
+                        (A) she 是主格，不能用在 "let" 後面<br>
+                        (C) herself 是反身代詞，邏輯不符<br>
+                        (D) her own 不符合 "let...know" 用法
+                    </div>
+
+                    <h3 class="subsection-title">⚠️ 容易混淆的地方</h3>
+
+                    <table class="comparison-table">
+                        <tr>
+                            <th>學生選項</th>
+                            <th>為什麼錯</th>
+                            <th>教學提示</th>
+                        </tr>
+                        <tr>
+                            <td>(A) she</td>
+                            <td>she 是主格（主詞），不能在 "let" 後</td>
+                            <td>動詞後面用賓格：me, him, her, us, them</td>
+                        </tr>
+                        <tr>
+                            <td>(C) herself</td>
+                            <td>反身代詞用於「同一人」，這裡不符</td>
+                            <td>自己做的事用反身：wash myself, see herself</td>
+                        </tr>
+                        <tr>
+                            <td>(D) her own</td>
+                            <td>"her own" 用於強調所有權，不符搭配</td>
+                            <td>"let know" 不搭 "own"</td>
+                        </tr>
+                    </table>
+
+                    <h3 class="subsection-title">✏️ 練習題</h3>
+
+                    <div class="example-box">
+                        <span class="label">試試看：</span>
+                        <div class="text">
+                            "Without Helen Mirren's strong leadership, the company would have been _____ to achieve its goals."<br>
+                            (A) able  (B) unable  (C) possibly  (D) hardly
+                        </div>
+                        <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #90caf9;">
+                            <strong>提示：</strong> "Without...would have been" = 虛擬語氣。沒有她的領導，公司會 ____ 達成目標？
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Strategy 2 -->
+            <div id="strategy2" class="tab-content">
+                <div class="section">
+                    <h2 class="section-title">策略 2️⃣ 句型分析法</h2>
+                    <p style="color: #666; margin-bottom: 20px;">適合：副詞、形容詞、複雜邏輯關係</p>
+
+                    <div class="example-box">
+                        <span class="label">📌 原題目：</span>
+                        <div class="text">
+                            <strong>Q107. "Giamatti's presentation lasted _____ three hours, so he was unable to answer any questions."</strong><br>
+                            (A) variously  (B) nearly  (C) rarely  (D) openly
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">🎯 解題步驟</h3>
+
+                    <div class="teaching-steps">
+                        <strong>第 1 步：辨識句子結構和邏輯關係</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                前半句：演講 lasted _____ three hours<br>
+                                後半句：so he was unable to answer<br>
+                                <strong>"so" = 因此、所以</strong> 表示因果關係
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 2 步：用中文理解邏輯</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                「演講進行了 _____ 三小時，所以他無法回答問題」<br>
+                                邏輯：演講時間長 → 沒時間回答<br>
+                                空格需要填「大約、接近」這樣的時間詞
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vocab-box">
+                        <strong>💡 核心詞彙意思：</strong><br>
+                        • variously = 各式各樣地 (manner, 不符)<br>
+                        • <strong>nearly = 將近、大約</strong> (time, ✓)<br>
+                        • rarely = 很少、罕見 (frequency, 不符)<br>
+                        • openly = 公開地 (manner, 不符)
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 3 步：選項篩選</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                ❌ (A) variously：修飾動作方式（怎樣進行），不修飾時間<br>
+                                ✅ (B) nearly：修飾時間（大約 3 小時），符合邏輯<br>
+                                ❌ (C) rarely：表示頻率（很少發生），與 "lasted 3 hours" 邏輯相反<br>
+                                ❌ (D) openly：修飾動作方式（公開地），不符
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-explanation">
+                        <strong>✅ 答案：(B) nearly</strong><br>
+                        "nearly three hours" = 將近三小時<br>
+                        這正好解釋了為什麼他沒時間回答問題。
+                    </div>
+
+                    <h3 class="subsection-title">🎯 如何區分這些詞</h3>
+
+                    <table class="comparison-table">
+                        <tr>
+                            <th>詞彙</th>
+                            <th>詞性/用途</th>
+                            <th>修飾什麼</th>
+                            <th>例句</th>
+                        </tr>
+                        <tr>
+                            <td>nearly</td>
+                            <td>副詞（時間量）</td>
+                            <td>時間、數量</td>
+                            <td>nearly finished = 幾乎完成</td>
+                        </tr>
+                        <tr>
+                            <td>variously</td>
+                            <td>副詞（方式）</td>
+                            <td>動詞、動作方式</td>
+                            <td>describe variously = 用各種方式描述</td>
+                        </tr>
+                        <tr>
+                            <td>rarely</td>
+                            <td>副詞（頻率）</td>
+                            <td>動詞</td>
+                            <td>rarely happens = 很少發生</td>
+                        </tr>
+                    </table>
+
+                    <h3 class="subsection-title">✏️ 練習題</h3>
+
+                    <div class="example-box">
+                        <span class="label">試試看：</span>
+                        <div class="text">
+                            "The new software system will _____ increase productivity in our office."<br>
+                            (A) significantly  (B) eventual  (C) final  (D) detailed
+                        </div>
+                        <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #90caf9;">
+                            <strong>提示：</strong> "will increase" 是動詞。空格要填什麼來修飾「增加」？
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Strategy 3 -->
+            <div id="strategy3" class="tab-content">
+                <div class="section">
+                    <h2 class="section-title">策略 3️⃣ 上下文推論法</h2>
+                    <p style="color: #666; margin-bottom: 20px;">適合：複雜句子、虛擬語氣、反向邏輯</p>
+
+                    <div class="example-box">
+                        <span class="label">📌 原題目：</span>
+                        <div class="text">
+                            <strong>Q111. "Without Helen Mirren's strong leadership, Fanning Industries' expansion into the Asian market would have been _____, making it impossible to enhance the educational development of students."</strong><br>
+                            (A) comparable  (B) eligible  (C) impossible  (D) unable
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">🎯 解題步驟</h3>
+
+                    <div class="teaching-steps">
+                        <strong>第 1 步：辨識虛擬語氣</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                句型：<strong>"Without...would have been..."</strong><br>
+                                意思：「如果沒有...，結果會是...」<br>
+                                這是「反事實」虛擬語氣，表示假設情況
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 2 步：理解上下文邏輯</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                有 Helen 的領導：Fanning 成功擴展到亞洲<br>
+                                沒有 Helen：Fanning 擴展會變成 _____ (什麼？)<br>
+                                後文提示：「making it impossible to enhance」= 導致不可能增進<br>
+                                <strong>所以擴展會是「不可能的」</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vocab-box">
+                        <strong>💡 詞彙辨析：</strong><br>
+                        • comparable = 可比較的（中立評價）<br>
+                        • eligible = 符合條件的（正面）<br>
+                        • <strong>impossible = 不可能的（負面）✓</strong><br>
+                        • unable = 無法的（通常修飾人，不修飾計畫）
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 3 步：邏輯排除</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                ❌ (A) comparable：中立評價，不能說明為什麼失敗<br>
+                                ❌ (B) eligible：正面詞彙，與後文「不可能增進」矛盾<br>
+                                ✅ (C) impossible：負面，符合「導致失敗」的邏輯<br>
+                                ❌ (D) unable：通常修飾人 (unable to do)，不修飾 "expansion"
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-explanation">
+                        <strong>✅ 答案：(C) impossible</strong><br>
+                        沒有 Helen 的領導 → 擴展變得不可能 → 教育發展不可能<br>
+                        上下文邏輯完整連貫。
+                    </div>
+
+                    <h3 class="subsection-title">🎯 虛擬語氣重點</h3>
+
+                    <div class="tips-box">
+                        <strong>三種虛擬語氣結構：</strong>
+                        <ul>
+                            <li><strong>假設現在：</strong> If + 過去式，主句 would + V
+                                <br>例："If I had time, I would help." (但我現在沒時間)</li>
+                            <li><strong>假設過去：</strong> If + had + pp，主句 would have + pp
+                                <br>例："If I had known, I would have helped." (但我當時不知道)</li>
+                            <li><strong>Without = 沒有...：</strong> "Without X, would have..."
+                                <br>例："Without your help, I would have failed."</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="subsection-title">✏️ 練習題</h3>
+
+                    <div class="example-box">
+                        <span class="label">試試看：</span>
+                        <div class="text">
+                            "If the financial statements had _____ the first-quarter errors, investors would have known about them."<br>
+                            (A) hidden  (B) exposed  (C) shown  (D) contained
+                        </div>
+                        <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #90caf9;">
+                            <strong>提示：</strong> "If...had revealed errors, investors would have known" = 如果財務報表 ____ 錯誤，投資者就會知道<br>
+                            空格應該填什麼動詞使句意完整？
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Strategy 4 -->
+            <div id="strategy4" class="tab-content">
+                <div class="section">
+                    <h2 class="section-title">策略 4️⃣ 中文轉換法</h2>
+                    <p style="color: #666; margin-bottom: 20px;">適合：所有題型。先懂中文意思，再選英文</p>
+
+                    <div class="example-box">
+                        <span class="label">📌 原題目：</span>
+                        <div class="text">
+                            <strong>Q116. "Financial analyst at Yorkshire, Inc. in Toronto _____ the effects on shareholder value when a company sells a part of its assets."</strong><br>
+                            (A) researches  (B) has researched  (C) researching  (D) will be researched
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">🎯 解題步驟</h3>
+
+                    <div class="teaching-steps">
+                        <strong>第 1 步：簡化英文句子</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                複雜版：Financial analyst at Yorkshire, Inc. in Toronto _____ the effects on shareholder value when a company sells a part of its assets.<br>
+                                <br>
+                                簡化版：A financial analyst in Toronto [_____ what?] the effects on shareholder value.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 2 步：轉換成中文，找出核心動詞</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                中文句意：「在多倫多的財務分析師____股東價值的影響（當公司出售資產的一部分時）」<br>
+                                <br>
+                                空格需要什麼？<br>
+                                → 檢查、研究、分析
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vocab-box">
+                        <strong>💡 關鍵詞：</strong><br>
+                        財務分析師的工作是什麼？<br>
+                        → <strong>research / analyze / examine</strong> = 研究、分析<br>
+                        所以答案應該是 <strong>"researches"</strong>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 3 步：檢查時態和句型</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                (A) researches ← <strong>現在簡單式，第三人稱單數 ✓</strong><br>
+                                (B) has researched ← 現在完成式，變成「已經研究過」，不符<br>
+                                (C) researching ← 進行式，不符合空格位置<br>
+                                (D) will be researched ← 被動語態，主詞是分析師，應該是主動
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="answer-explanation">
+                        <strong>✅ 答案：(A) researches</strong><br>
+                        • 主詞：analyst (第三人稱單數)<br>
+                        • 動詞：researches (現在簡單式，表示他的職責)<br>
+                        • 句意：財務分析師研究股東價值的影響
+                    </div>
+
+                    <h3 class="subsection-title">🎯 中文轉換的 4 步驟模板</h3>
+
+                    <table class="comparison-table">
+                        <tr>
+                            <th>步驟</th>
+                            <th>做什麼</th>
+                            <th>例子</th>
+                        </tr>
+                        <tr>
+                            <td><strong>1. 簡化</strong></td>
+                            <td>刪掉修飾詞，保留主要結構</td>
+                            <td>"The analyst at Yorkshire, Inc. in Toronto _____ the effects" → "An analyst _____ the effects"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. 翻譯</strong></td>
+                            <td>轉成簡單中文</td>
+                            <td>"分析師____效果" (什麼詞？)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. 邏輯</strong></td>
+                            <td>根據職責、上下文判斷</td>
+                            <td>分析師的工作 → 研究、分析</td>
+                        </tr>
+                        <tr>
+                            <td><strong>4. 驗證</strong></td>
+                            <td>檢查時態、詞性、句型</td>
+                            <td>現在簡單式 ✓，主動語態 ✓，第三人稱 ✓</td>
+                        </tr>
+                    </table>
+
+                    <h3 class="subsection-title">✏️ 練習題</h3>
+
+                    <div class="example-box">
+                        <span class="label">試試看：</span>
+                        <div class="text">
+                            "All employees are _____ that the payment of union dues may be submitted at any time."<br>
+                            (A) recognized  (B) respected  (C) rejected  (D) reminded
+                        </div>
+                        <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #90caf9;">
+                            <strong>提示：</strong> 用中文重說：「所有員工都被____工會會費可以隨時繳納」<br>
+                            空格應該是什麼？ (A) 認可 (B) 尊重 (C) 拒絕 (D) 提醒
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vocabulary Learning Method -->
+            <div id="vocab" class="tab-content">
+                <div class="section">
+                    <h2 class="section-title">📚 背單字的高效方法</h2>
+                    <p style="color: #666; margin-bottom: 20px;">不是死背，而是用查字典和重複接觸形成肌肉記憶</p>
+
+                    <div class="info-banner">
+                        💡 <strong>核心原則：</strong> 大量查字典 + 多次接觸 + 做題實踐 = 真正掌握詞彙。不要只看中文翻譯，要看例句、同義詞、詞性變化。
+                    </div>
+
+                    <h3 class="subsection-title">🔍 高效背單字的 5 步驟</h3>
+
+                    <div class="teaching-steps">
+                        <strong>第 1 步：大量查字典，不是死背</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                遇到不認識的詞，<strong>一定要查字典</strong>，不要猜測<br>
+                                推薦使用：<br>
+                                🔗 <strong><a href="https://www.oxfordlearnersdictionaries.com/" target="_blank" style="color: #667eea; text-decoration: underline;">Oxford Learners Dictionaries</a></strong> (最推薦 A2 學生)<br>
+                                🔗 <strong><a href="https://www.vocabulary.com/" target="_blank" style="color: #667eea; text-decoration: underline;">Vocabulary.com</a></strong> (有例句和遊戲)<br>
+                                <br>
+                                <strong>為什麼？</strong> 字典有：單詞定義、例句、同義詞、詞性變化 → 遠比中文翻譯有用
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 2 步：不只看翻譯，看例句和詞性</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                查 "research" 不要只記「研究」：<br>
+                                ✓ <strong>一定要看：</strong><br>
+                                • 詞性：verb (動詞) / noun (名詞)<br>
+                                • 例句：The analyst researches the effects.<br>
+                                • 同義詞：study, investigate, examine<br>
+                                • 時態變化：research → researches → researched → researching<br>
+                                <br>
+                                ✗ <strong>不要只是：</strong> research = 研究 ❌
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 3 步：把單字放回題目脈絡</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                查完單字後，<strong>回到原題目</strong>，確認是否理解<br>
+                                例："Financial analyst _____ the effects"<br>
+                                → 查完 "research" 後，問自己：在這個句子裡，"researches" 是什麼意思？是否符合邏輯？
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 4 步：記錄「易混淆詞」</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                準備一本筆記本，記錄：<br>
+                                • 常出現的詞彙<br>
+                                • 容易混淆的相似詞<br>
+                                • 固定搭配<br>
+                                <br>
+                                例如：<br>
+                                <strong>nearly vs rarely</strong><br>
+                                • nearly = 將近、大約（時間/數量）<br>
+                                • rarely = 很少、罕見（頻率）<br>
+                                💡 記憶技巧："nearly near" = 接近 | "rarely rare" = 罕見
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teaching-steps">
+                        <strong>第 5 步：重複接觸形成肌肉記憶</strong>
+                        <div class="step">
+                            <span class="step-number">→</span>
+                            <div class="step-content">
+                                <strong>不要期待第一次就記住！</strong><br>
+                                研究顯示，一個單字需要接觸 <strong>5-17 次</strong> 才能真正記住<br>
+                                <br>
+                                做法：<br>
+                                1️⃣ 做題時查字典<br>
+                                2️⃣ 記下易混詞<br>
+                                3️⃣ 一週後再復習<br>
+                                4️⃣ 在新題目中再次遇到時，試著回想<br>
+                                5️⃣ 重複 3-4 次 → 形成肌肉記憶 ✅
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">📱 你的背單字計畫</h3>
+
+                    <table class="comparison-table">
+                        <tr>
+                            <th>時間點</th>
+                            <th>你應該做什麼</th>
+                            <th>這樣做的好處</th>
+                        </tr>
+                        <tr>
+                            <td><strong>做題時</strong></td>
+                            <td>遇到不認識的詞 → 馬上查字典（Oxford / Vocabulary.com）</td>
+                            <td>即時理解題目、看到詞彙實際用法</td>
+                        </tr>
+                        <tr>
+                            <td><strong>做完題目後</strong></td>
+                            <td>整理「易混詞」筆記本，記下同義詞和詞性變化</td>
+                            <td>加深印象，下次不會搞混</td>
+                        </tr>
+                        <tr>
+                            <td><strong>一週後</strong></td>
+                            <td>復習易混詞筆記本，試著回想意思（不看中文）</td>
+                            <td>形成肌肉記憶，真正掌握詞彙</td>
+                        </tr>
+                        <tr>
+                            <td><strong>做新題目時</strong></td>
+                            <td>再次遇到同樣詞彙，試著在查字典前回想意思</td>
+                            <td>確認這個詞已經真正記住</td>
+                        </tr>
+                    </table>
+
+                    <h3 class="subsection-title">💡 查字典的 3 個技巧</h3>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 1：用 Oxford Learners 看「簡單定義」</strong>
+                        <ul>
+                            <li>Oxford 的定義是為初級學生寫的，比一般字典簡單</li>
+                            <li>會標示詞性（n., v., adj., adv.）</li>
+                            <li>有大量例句，直接看例句比讀定義快</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 2：在 Vocabulary.com 看「同義詞」和「相似詞」</strong>
+                        <ul>
+                            <li>Vocabulary.com 會列出相似或對比的詞</li>
+                            <li>例：nearly vs almost vs practically（都表示「大約」，但細微不同）</li>
+                            <li>幫助你區分容易混淆的詞</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 3：重點看「例句」，忽略複雜的語法說明</strong>
+                        <ul>
+                            <li>不需要讀完所有說明</li>
+                            <li>直接看 2-3 個例句，感受單字在實際句子中的用法</li>
+                            <li>這是最快速學習單字的方法</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="subsection-title">⚖️ 單字背誦 vs 做題實踐</h3>
+
+                    <div class="key-point">
+                        <strong>❌ 不要做這些：</strong><br>
+                        1. 背單詞表（沒有脈絡，容易忘）<br>
+                        2. 只看中文翻譯（無法理解用法）<br>
+                        3. 一次記住所有變化形式<br>
+                        4. 查完字典就放著，不復習<br>
+                        <br>
+                        <strong>✅ 應該做這些：</strong><br>
+                        1. 在做題時查字典，邊做邊學<br>
+                        2. 看例句、詞性、同義詞<br>
+                        3. 記易混詞，一週復習一次<br>
+                        4. 在新題目中重複接觸同個詞彙
+                    </div>
+
+                    <div class="answer-explanation">
+                        <strong>🎯 最重要的：</strong><br>
+                        <strong>背單字 = 大量查字典 + 多次接觸 + 形成肌肉記憶</strong><br>
+                        <br>
+                        一個詞彙需要看 5-17 次才能真正掌握，不要期待一次就記住。持續使用字典，在做題過程中自然背誦。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips Summary -->
+            <div id="tips" class="tab-content">
+                <div class="section">
+                    <h2 class="section-title">🚀 解題技巧速查表</h2>
+
+                    <h3 class="subsection-title">🎯 遇到不同題型，用哪個策略？</h3>
+
+                    <table class="comparison-table">
+                        <tr>
+                            <th>題型</th>
+                            <th>最有效的策略</th>
+                            <th>解題重點</th>
+                            <th>例題</th>
+                        </tr>
+                        <tr>
+                            <td><strong>代詞填空</strong></td>
+                            <td>關鍵詞提取</td>
+                            <td>識別 "let...know" 等搭配</td>
+                            <td>Q101 (her)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>副詞/形容詞</strong></td>
+                            <td>句型分析</td>
+                            <td>理解詞性修飾關係</td>
+                            <td>Q107 (nearly)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>複雜邏輯</strong></td>
+                            <td>上下文推論</td>
+                            <td>虛擬語氣、因果關係</td>
+                            <td>Q111 (impossible)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>綜合題型</strong></td>
+                            <td>中文轉換</td>
+                            <td>先懂意思，再選答案</td>
+                            <td>Q116 (researches)</td>
+                        </tr>
+                    </table>
+
+                    <h3 class="subsection-title">🚀 5 個高效解題技巧</h3>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 1：不懂的詞，立即用中文翻譯</strong>
+                        <ul>
+                            <li>遇到不會的英文詞，馬上用中文理解題目意思</li>
+                            <li>不要期待完全理解每個詞彙</li>
+                            <li>例："without Helen would have been ___" → 「沒有Helen會是____」 ← 理解這個中文，比完全讀懂英文更重要</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 2：用「排除法」，不追求完美理解</strong>
+                        <ul>
+                            <li>你不需要 100% 理解每個選項</li>
+                            <li>找出「肯定不對」的選項，逐個排除</li>
+                            <li>例："rarely" = 很少 + 題目說「進行了 3 小時」 → 邏輯不符 ❌ → 排除</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 3：記住「常見固定搭配」</strong>
+                        <ul>
+                            <li>背誦常見搭配，不用每次都分析</li>
+                            <li>例：<br>
+                            • "let sb know" = 告訴<br>
+                            • "would have been + 形容詞" = 虛擬（假如...會...）<br>
+                            • "making it impossible" = 導致不可能</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 4：每個選擇都要有邏輯</strong>
+                        <ul>
+                            <li>不要「隨便選」</li>
+                            <li>為每個答案給出理由</li>
+                            <li>例：「我選 (A) 不選 (B)，因為 'eligible' 表示符合條件，題目要表示失敗，所以不符」</li>
+                        </ul>
+                    </div>
+
+                    <div class="tips-box">
+                        <strong>✓ 技巧 5：先化簡，再分析</strong>
+                        <ul>
+                            <li>複雜句子太難 → 刪掉修飾詞 → 找核心結構</li>
+                            <li>這是理解複雜題的關鍵</li>
+                            <li>例：<br>
+                            複雜："Financial analyst at Yorkshire, Inc. in Toronto _____ the effects..."<br>
+                            簡化："An analyst _____ the effects"<br>
+                            中文："分析師____效果" → 什麼動詞？→ 研究、分析</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="subsection-title">❌ 常見的解題誤區</h3>
+
+                    <div class="key-point">
+                        <strong>❌ 不要陷入這些誤區：</strong><br>
+                        1. 期待完全理解每個詞 → 你不需要<br>
+                        2. 只選答案，不想理由 → 每個選擇都要有邏輯<br>
+                        3. 看到複雜詞彙就放棄 → 用中文翻譯，繼續解題<br>
+                        4. 背單詞但不看例句 → 必須理解如何使用<br>
+                        5. 試著用英文理解英文 → 用中文輔助更快！
+                    </div>
+
+                    <h3 class="subsection-title">⏱️ 推薦的做題流程（每題 10-15 分鐘）</h3>
+
+                    <div class="teaching-steps">
+                        <strong>按這個步驟做題，快速又準確：</strong>
+                        <div class="step">
+                            <span class="step-number">1.</span>
+                            <div class="step-content">
+                                <strong>用中文理解題目</strong> (2 分鐘)<br>
+                                不懂的詞馬上查字典或用中文翻譯<br>
+                                例："題目意思：一個分析師在多倫多____股東價值的影響"
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2.</span>
+                            <div class="step-content">
+                                <strong>判斷空格應該是什麼詞性/意思</strong> (3 分鐘)<br>
+                                例："應該是動詞還是形容詞？意思是正面還是負面？時態是什麼？"
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3.</span>
+                            <div class="step-content">
+                                <strong>逐個排除不符的選項</strong> (5 分鐘)<br>
+                                例："(B) 為什麼排除？因為 'eligible' 表示符合條件，但題目講的是失敗，所以不符"
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">4.</span>
+                            <div class="step-content">
+                                <strong>確認答案，回顧邏輯</strong> (2 分鐘)<br>
+                                例："答案是 (A)，因為...。下次遇到類似題目就想起這個例子"
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const tabId = button.getAttribute('data-tab');
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+                button.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+                window.scrollTo(0, 0);
+            });
+        });
+    </script>
+</body>
+</html>
